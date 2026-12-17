@@ -178,15 +178,13 @@ Alexander J. Fisher
   - **LinkedIn**: https://www.linkedin.com/in/alexjfisher
 
 Matthew Fernandez
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/mattfdez
 
 Nicholas Moffa
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/nicholas-moffa
 
 
 ## Acknowledgments
-We would like to thank Kuan Huang, Ph.D. (***REMOVED***@kean.edu) who advised us during our graduate college course at Kean University (CPS 5801 - Advanced Artificial Intelligence) for this project.
+We would like to thank Kuan Huang, Ph.D. who advised us during our graduate college course at Kean University (CPS 5801 - Advanced Artificial Intelligence) for this project.
 
 ---
